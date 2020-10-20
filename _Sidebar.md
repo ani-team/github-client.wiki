@@ -1,4 +1,11 @@
-## Ссылки
+### Menu
+- [CodeStyle](/code-style)
+- [Ссылки](/links)
+
+
+***
+
+### Ссылки
 
 - [Требования](https://drive.google.com/file/d/1fgxaJg6u_TnDB7QyZPPtVwcGmFndIbhv/view?usp=sharing)
 - [Github API:docs](https://docs.github.com/en/free-pro-team@latest/graphql)
