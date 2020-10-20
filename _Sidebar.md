@@ -1,6 +1,5 @@
 ### Menu
 - [CodeStyle](/code-style)
-- [Ссылки](/links)
 
 
 ***
