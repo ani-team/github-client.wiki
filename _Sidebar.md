@@ -1,5 +1,5 @@
 ### Menu
-- [CodeStyle](/code-style)
+- [CodeStyle](/CodeStyle)
 
 
 ***
