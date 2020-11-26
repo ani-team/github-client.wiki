@@ -1,1 +1,3 @@
-ITIS, React Akvelon course, 2020
+<img alt="favicon" src="https://avatars2.githubusercontent.com/oa/1406180?s=140&u=b44629cbec5079f99a61e6f1b6297bc4797f796b&v=4" height=48 align="left" />
+
+ANI Team, 2020
