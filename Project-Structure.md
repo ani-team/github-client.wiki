@@ -46,6 +46,7 @@ Project was structured by [Feature Driven Development](https://www.notion.so/Fea
 
 ## API
 - `src/models.gen.ts` - generated models types from graphql schema
+   > But import models through `models.ts` - see below "usage" section
 - `src/{path/to/feature}/{query}.gql` - request file (query / mutation) for fetch / post information by server API
 - `src/{path/to/feature}/{query}.gen.ts` - **READONLY** module with generated ts code of related request (in same dir with same name)
 
@@ -64,9 +65,9 @@ function YourComponent(props: Props) {
 #### Use models
 ```ts
 // Non runtime imports (better)
-import("models.gen").Claim
+import("models").Claim
 // ES2015 module imports (little bit worse, since without runtime code)
-import { Claim } from "models.gen"
+import { Claim } from "models"
 ```
 
 > codegen by `@graphql-codegen`, more details in [codegen.yml](/codegen.yml)
